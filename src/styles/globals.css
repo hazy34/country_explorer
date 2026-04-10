@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #fff1f9, #f6edff);
+  color:black(0, 0, 0);
+}
+
+/* Layout */
+.main {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+}
+
+.nav-links a {
+  color: black;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* Search */
+.search-container {
+  margin-top: 30px;
+}
+
+.search-container input {
+  padding: 12px;
+  width: 260px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
+
+.search-container button {
+  padding: 12px 20px;
+  margin-left: 10px;
+  border-radius: 25px;
+  border: none;
+  background: #af9a9b;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+}
+
+/* Country Card */
+.country-card {
+  margin: 40px auto;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 30px rgba(197, 33, 33, 0.3);
+  transition: 0.3s;
+}
+
+.country-card:hover {
+  transform: scale(1.02);
+}
+
+
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #7881ff;
+  text-decoration: none;
+}
+
+/* Error */
+.error {
+  margin-top: 20px;
+  color: #ff4d4d;
+}
+.about-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.about-intro {
+  font-size: 18px;
+  margin: 20px 0 40px;
+}
+
+/* Sections */
+.about-section {
+  margin-top: 40px;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.feature-card {
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 10px 0;
+}
